@@ -3,3 +3,7 @@
 git config --global --list
 
 git push -u origin main
+git restore filename
+git reset file.txt
+
+git pull --rebase origin1 main #clone->chnaged in local-->pushing to remote
